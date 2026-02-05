@@ -1,0 +1,12 @@
+
+---
+
+## 🔥 Optional Enhancements (Highly Recommended)
+
+If you want this to **stand out on GitHub**, I’d add:
+
+### ✅ `.gitignore`
+```gitignore
+.terraform/
+terraform.tfstate*
+*.tfvars
